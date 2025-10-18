@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\bin\Debug\net8.0\Task19.10.exe
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\bin\Debug\net8.0\Task19.10.deps.json
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\bin\Debug\net8.0\Task19.10.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\bin\Debug\net8.0\Task19.10.dll
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\bin\Debug\net8.0\Task19.10.pdb
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.dll
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\refint\Task19.10.dll
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.pdb
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\Task19.10.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\Task19.10\Task19.10\obj\Debug\net8.0\ref\Task19.10.dll
